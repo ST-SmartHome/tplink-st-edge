@@ -1,5 +1,5 @@
-name: 'TP-Link'
-packageKey: 'tplink.bcandersen'
+name: 'TP-Link ST-SmartHome'
+packageKey: 'tplink-st-smarthome'
 permissions:
   lan: {}
   discovery: {}

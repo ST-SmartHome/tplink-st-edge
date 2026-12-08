@@ -1,10 +1,9 @@
 # TP-Link SmartThing Edge
 TP-Link driver for the SmartThings Edge platform
 
-## Invitation Links
-Beta: https://bestow-regional.api.smartthings.com/invite/VD2Nra5KoL25
+This is ST-SmartHome's fork of [bcandersen/tplink-st-edge](https://github.com/bcandersen/tplink-st-edge), published as **TP-Link ST-SmartHome** on the [Smartthings SmartHome channel](https://github.com/ST-SmartHome/smartthings-drivers). It adds an optional IP Address setting (below), offered upstream in [bcandersen/tplink-st-edge#7](https://github.com/bcandersen/tplink-st-edge/pull/7). Everything else is the original driver.
 
-Release: https://bestow-regional.api.smartthings.com/invite/qyMZoGYJD42m
+Original driver's channel invitations: [Beta](https://bestow-regional.api.smartthings.com/invite/VD2Nra5KoL25), [Release](https://bestow-regional.api.smartthings.com/invite/qyMZoGYJD42m)
 
 ## IP Address setting
 Devices are found automatically by a broadcast on the hub's network. A device on a different network or VLAN from the hub can't be found that way: enter its IP address in the device's **IP Address (optional)** setting, and the driver talks to it directly at that address. Give the device a fixed address (a DHCP reservation) so the setting stays correct. Leave the setting blank for automatic discovery.
