@@ -3,7 +3,8 @@ local fields = {
   POLL_TIMEOUTS = "poll_timeouts",
   POLL_TIMER = "poll_timer",
   TPLINK_OBJECT = "tplink_object",
-  ADDED_IP = "added_ip"
+  ADDED_IP = "added_ip",
+  FAILING_SINCE = "failing_since"
 }
 
 return fields

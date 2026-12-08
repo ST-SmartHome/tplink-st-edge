@@ -163,6 +163,10 @@ local function update_state(driver, device)
   end
 end
 
+-- Offline only after this long without a reply: polls run every 2 s, and a
+-- plug that drops off Wi-Fi for a few seconds isn't shown offline.
+local OFFLINE_AFTER_SECONDS = 60
+
 local function start_poll(device)
   local poll_timer = device:get_field(FIELDS.POLL_TIMER)
   if poll_timer ~= nil then
@@ -181,6 +185,7 @@ local function start_poll(device)
       local response, err = tplink_obj:get_state(.5)
       if response then
         device:set_field(FIELDS.POLL_TIMEOUTS, 0)
+        device:set_field(FIELDS.FAILING_SINCE, nil)
         if not online then
           log.info("[" .. device.id .. "] Marking TP-Link device online: " .. device.label)
           device:set_field(FIELDS.ONLINE, true)
@@ -193,7 +198,12 @@ local function start_poll(device)
             device.label .. " at " .. tplink_obj.ipv4 .. ":" .. tplink_obj.port .. '": ' .. err
         )
         local poll_timeouts = device:get_field(FIELDS.POLL_TIMEOUTS)
-        if poll_timeouts >= 5 then
+        local failing_since = device:get_field(FIELDS.FAILING_SINCE)
+        if not failing_since then
+          failing_since = os.time()
+          device:set_field(FIELDS.FAILING_SINCE, failing_since)
+        end
+        if os.time() - failing_since >= OFFLINE_AFTER_SECONDS then
           if online then
             log.info("[" .. device.id .. "] Marking TP-Link device offline: " .. device.label)
             device:set_field(FIELDS.ONLINE, false)
