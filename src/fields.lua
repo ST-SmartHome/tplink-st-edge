@@ -4,7 +4,8 @@ local fields = {
   POLL_TIMER = "poll_timer",
   TPLINK_OBJECT = "tplink_object",
   ADDED_IP = "added_ip",
-  FAILING_SINCE = "failing_since"
+  FAILING_SINCE = "failing_since",
+  LAST_IP = "last_ip"
 }
 
 return fields
