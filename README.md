@@ -1,7 +1,7 @@
 # TP-Link SmartThing Edge
 TP-Link driver for the SmartThings Edge platform
 
-This is ST-SmartHome's fork of [bcandersen/tplink-st-edge](https://github.com/bcandersen/tplink-st-edge), published as **TP-Link ST-SmartHome** on the [Smartthings SmartHome channel](https://github.com/ST-SmartHome/smartthings-drivers). It adds an optional IP Address setting (below), offered upstream in [bcandersen/tplink-st-edge#7](https://github.com/bcandersen/tplink-st-edge/pull/7). Everything else is the original driver. Using it is subject to the [ST-SmartHome terms of use](https://github.com/ST-SmartHome/smartthings-drivers/blob/main/TERMS.md).
+This is ST-SmartHome's fork of [bcandersen/tplink-st-edge](https://github.com/bcandersen/tplink-st-edge), published as **TP-Link ST-SmartHome** on the [Smartthings SmartHome channel](https://github.com/ST-SmartHome/smartthings-drivers). It adds an optional IP Address setting (below), offered upstream in [bcandersen/tplink-st-edge#7](https://github.com/bcandersen/tplink-st-edge/pull/7). Everything else is the original driver. Using it is subject to the [ST-SmartHome terms of use](https://github.com/ST-SmartHome/smartthings-drivers/blob/main/TERMS.md). The drivers are free; if they're useful to you, you can support them through [GitHub Sponsors](https://github.com/sponsors/benmanfield).
 
 Original driver's channel invitations: [Beta](https://bestow-regional.api.smartthings.com/invite/VD2Nra5KoL25), [Release](https://bestow-regional.api.smartthings.com/invite/qyMZoGYJD42m)
 
